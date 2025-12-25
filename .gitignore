@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+arxiv-rag/venv/
+
+# Environment variables / API keys
+.env
+
+# FAISS index and metadata
+index.faiss
+metadata.pkl
+
+# macOS / system files
+.DS_Store
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+
+# Local data files
+data/
+Miniforge3-MacOSX-x86-64.sh
